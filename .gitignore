@@ -1,0 +1,13 @@
+# Ignore temporary and incomplete download files
+*.crdownload
+*.part
+*.tmp
+*.temp
+*.download
+
+# Ignore Microsoft Office lock files
+~$*
+
+# Ignore Windows metadata files
+Thumbs.db
+desktop.ini
